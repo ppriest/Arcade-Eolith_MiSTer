@@ -26,6 +26,13 @@ A MiSTer FPGA core for Eolith's Hyperstone arcade boards (MAME's `vegaeo.cpp`, `
 
 ## History
 
+* **20261212** (`releases/Arcade-Eolith_20261212.rbf`, commit `833df4d`, fitter seed 2)
+  * MiSTer framework (`sys/`) updated to the current template: `hps_io`'s analog triggers and
+    optional force feedback, the triple-buffered `arcade_video` fix, registered analog audio pins
+  * No core changes. Seed 1 missed the 148.5 MHz HDMI clock by 0.406 ns
+  * `scripts/build_staged.py` dropped: the MCP server's copy builds a seed in its own stage, and
+    `scripts/core.json` carries the same presence gate
+
 * **20261011** (`releases/Arcade-Eolith_20261011.rbf`, commit `82f4991`, fitter seed 1)
   * QS1000 sound closer to the chip than MAME, from a Hidden Catch PCB recording, a Mission Craft PCB
     recording and General MIDI files recorded on a QS1000 (`docs/QS1000_FEATURES.md`): held notes loop and
